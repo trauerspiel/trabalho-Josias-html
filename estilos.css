@@ -1,0 +1,63 @@
+/* 1. Fundo da página */
+body {
+    background-color: #f0f8ff; /* cor suave */
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+/* 2. Título h1 */
+h1 {
+    color: #2a52be;
+    text-align: center;
+}
+
+/* 3. Parágrafo */
+p {
+    font-size: 18px;
+    text-align: justify;
+}
+
+/* 4. Lista não ordenada */
+ul li {
+    margin-bottom: 10px;
+}
+
+/* 5. Imagens */
+img {
+    border-radius: 10px;
+    width: 300px;
+    height: auto;
+}
+
+/* 6. Tabela estilizada */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table, th, td {
+    border: 1px solid #999;
+}
+
+th {
+    background-color: #4682b4;
+    color: white;
+    padding: 10px;
+}
+
+td {
+    padding: 10px;
+    text-align: center;
+}
+
+/* 7. Link com hover */
+a {
+    color: #0077cc;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+a:hover {
+    color: #ff4500;
+}
